@@ -95,7 +95,7 @@ export default function Home() {
             <div className="bg-indigo-100 rounded-lg px-3 py-3">
               <span className="text-xs font-medium text-indigo-800">4:20 PM</span>
             </div>
-          </div>
+          </div>ñ
 
           {/* Task 5 - Pending */}
           <div className="flex items-center gap-3">
